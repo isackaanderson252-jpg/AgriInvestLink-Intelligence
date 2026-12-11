@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriInvestLink Intelligence</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f2;
+      color: #20352a;
+    }
+    header {
+      background: #174d32;
+      color: white;
+      padding: 24px;
+    }
+    header h1 { margin: 0 0 8px; }
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    main { padding: 24px; max-width: 1100px; margin: auto; }
+    .welcome {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #00000010;
+    }
+    .card h3 { color: #287348; }
+    .number { font-size: 28px; font-weight: bold; }
+    button {
+      background: #287348;
+      color: white;
+      border: 0;
+      padding: 12px 18px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #66756a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AgriInvestLink Intelligence</h1>
+    <p>Agricultural Investment & Farm Management Platform</p>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#investments">Investments</a>
+      <a href="#farms">Farm Management</a>
+      <a href="#intelligence">Intelligence</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Welcome to AgriInvestLink</h2>
+      <p>Smart agricultural investment and farm management for Tanzania.</p>
+      <button onclick="alert('Welcome to AgriInvestLink Intelligence!')">
+        Get Started
+      </button>
+    </section>
+
+    <section id="dashboard">
+      <h2>Investment Dashboard</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Total Investments</h3>
+          <p class="number">0</p>
+          <p>Registered investments</p>
+        </div>
+        <div class="card">
+          <h3>Active Farms</h3>
+          <p class="number">0</p>
+          <p>Managed agricultural projects</p>
+        </div>
+        <div class="card">
+          <h3>Farm Revenue</h3>
+          <p class="number">TZS 0</p>
+          <p>Recorded revenue</p>
+        </div>
+        <div class="card">
+          <h3>AI Intelligence</h3>
+          <p class="number">Coming Soon</p>
+          <p>Agricultural decision support</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="investments" class="card" style="margin-top:22px">
+      <h2>Investment Management</h2>
+      <p>Track agricultural investment opportunities and investor activities.</p>
+    </section>
+
+    <section id="farms" class="card" style="margin-top:22px">
+      <h2>Farm Management</h2>
+      <p>Monitor farm operations, crops, activities and production.</p>
+    </section>
+
+    <section id="intelligence" class="card" style="margin-top:22px">
+      <h2>Agricultural Intelligence</h2>
+      <p>Future tools for crop planning, market analysis, price monitoring and risk assessment.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 AgriInvestLink Intelligence. All rights reserved.
+  </footer>
+</body>
+</html>
